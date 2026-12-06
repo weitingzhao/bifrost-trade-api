@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paths": {
+    ".": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "repo root files of bifrost-trade-api: the package, its build and its agent notes; a payload the platform runs (LAW-10)"
+    },
+    "config": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: this repo's own declarations (this ownership table and service config)"
+    },
+    "contracts": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: its published API contracts"
+    },
+    "docs": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: its documentation"
+    },
+    "scripts": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: its build, check and operator scripts"
+    },
+    "src": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: the service's code"
+    },
+    "tests": {
+      "domains": [
+        "payload"
+      ],
+      "basis": "bifrost-trade-api: its tests"
+    }
+  }
+}
